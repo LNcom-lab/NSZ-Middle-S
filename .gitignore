@@ -1,0 +1,6 @@
+# 构建产物与本地临时文件
+dist/
+.shots/
+node_modules/
+*.log
+南沈灶中学官网-上线包.zip

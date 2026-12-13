@@ -1,0 +1,44 @@
+{
+  "name": "东台市南沈灶镇中学",
+  "short_name": "南沈灶中学",
+  "description": "东台市南沈灶镇中学官网 · 向下扎根，向上生长",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdfcf5",
+  "theme_color": "#0b261b",
+  "icons": [
+    {
+      "src": "./assets/images/logo-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/images/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "招生工作",
+      "url": "./admission/index.html"
+    },
+    {
+      "name": "在线报名",
+      "url": "./enroll/index.html"
+    },
+    {
+      "name": "成绩查询",
+      "url": "./grades/index.html"
+    },
+    {
+      "name": "校历",
+      "url": "./calendar/index.html"
+    }
+  ]
+}
